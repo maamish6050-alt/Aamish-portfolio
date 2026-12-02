@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=05486302-bade-49f4-94ff-05530ea454a2
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aamish — Video Editor</title>
+<style>
+:root{--bg:#fff;--sf:#f4f4f6;--tx:#111;--mu:#6b6b73;--ac:#e5484d;--bd:#e4e4e8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c0c0e;--sf:#17171a;--tx:#f2f2f4;--mu:#9a9aa2;--bd:#2a2a2f;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c0c0e;--sf:#17171a;--tx:#f2f2f4;--mu:#9a9aa2;--bd:#2a2a2f;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+*{box-sizing:border-box}a{color:inherit}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--bd);z-index:9;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw}
+.logo{font-weight:700;letter-spacing:.5px}.logo b{color:var(--ac)}
+nav a{text-decoration:none;margin-left:18px;font-size:14px;color:var(--mu)}nav a:hover{color:var(--tx)}
+section{padding:72px 5vw;max-width:1100px;margin:auto}
+.hero{padding-top:96px;padding-bottom:80px}
+.hero small{color:var(--ac);font-weight:600;letter-spacing:2px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(36px,8vw,68px);line-height:1.05;margin:12px 0 16px;letter-spacing:-1.5px}
+h2{font-size:28px;margin:0 0 24px;letter-spacing:-.5px}
+.mu{color:var(--mu)}
+.btn{background:var(--ac);color:#fff;border:0;padding:12px 22px;border-radius:8px;font:600 15px inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.o{background:none;color:var(--tx);border:1px solid var(--bd)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.chip{border:1px solid var(--bd);background:none;color:var(--tx);padding:7px 16px;border-radius:99px;cursor:pointer;font:14px inherit}
+.chip.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.pc{cursor:pointer}
+.th{aspect-ratio:16/9;background:var(--sf) center/cover;border-radius:10px;position:relative;border:1px solid var(--bd)}
+.th::after{content:"▶";position:absolute;inset:0;display:grid;place-items:center;color:#fff;font-size:28px;text-shadow:0 2px 12px rgba(0,0,0,.6);opacity:.9}
+.pc h3{margin:10px 0 0;font-size:17px}.pc small{color:var(--mu)}
+.sv{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.sv div{background:var(--sf);padding:20px;border-radius:10px;border:1px solid var(--bd);font-weight:600}
+footer{border-top:1px solid var(--bd);padding:28px 5vw;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:var(--mu);font-size:14px}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:50;display:none;padding:calc(env(safe-area-inset-top,0px) + 16px) 16px 16px;overflow:auto}
+.ov.open{display:block}
+.box{background:var(--bg);max-width:760px;margin:auto;border-radius:12px;padding:22px;border:1px solid var(--bd)}
+.box video,.box .th{width:100%;border-radius:8px}
+input,select,textarea{width:100%;padding:10px 12px;margin:0 0 10px;border:1px solid var(--bd);border-radius:8px;background:var(--sf);color:var(--tx);font:15px inherit}
+textarea{min-height:80px}label{display:block;font-size:13px;color:var(--mu);margin-bottom:4px}
+.tb{background:none;border:0;padding:8px 14px;cursor:pointer;color:var(--mu);font:600 14px inherit;text-transform:capitalize;border-bottom:2px solid transparent}
+.tb.on{color:var(--tx);border-color:var(--ac)}
+.card{background:var(--sf);padding:16px;border-radius:10px;margin:14px 0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--bd)}
+.lnk{background:none;border:0;color:var(--ac);cursor:pointer;font:600 14px inherit}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+</style><style>artifact-sync,artifact-local{display:contents}</style></head><body class="">
+<header><div class="logo" id="lg">Aamish<b>.</b></div><nav><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<div id="root" class=""></div>
+<div id="adm" class="ov"></div><div id="lb" class="ov"></div>
+<script type="application/json" id="data">{"profile":{"name":"Aamish","role":"Video Editor","tagline":"I turn raw footage into stories that hold attention, with sharp cuts, clean color and sound that lands.","about":"Professional Video Editor | Creative Storyteller\n\nWelcome to my video editing portfolio.\n\nI am a dedicated and creative Video Editor with a passion for visual storytelling and crafting high-quality video content. I specialize in transforming raw footage into polished, engaging, and visually compelling videos that communicate ideas effectively and capture audience attention.\n\nMy expertise includes video editing, cinematic storytelling, smooth transitions, color grading, sound design, motion effects, and social media content creation. I focus on combining creativity with technical precision to deliver professional results that align with each project's vision and objectives.\n\nThis portfolio highlights my skills, creativity, and commitment to producing impactful visual content.\n\nMy vision is simple: to turn creative ideas into powerful visual experiences.","services":"Video Editing\nColor Grading\nMotion Graphics\nSound Design","email":"m.aamish6050@gmail.com","instagram":"","youtube":""},"cats":["Commercials & Ads","YouTube & Social","Wedding & Events","Motion Graphics"],"projects":[]}</script>
+<script>
+const S=JSON.parse(document.getElementById('data').textContent);
+let admin=false,draft=null,tab='projects',filter='All';
+try{admin=sessionStorage.getItem('adm')==='1'}catch(e){}
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^(https:\/\/|media\/|data:image\/)/.test(u||'')?u:'';
+function site(){
+ const P=S.profile,list=filter==='All'?S.projects:S.projects.filter(p=>p.cat===filter);
+ $('#lg').innerHTML=esc(P.name)+'<b>.</b>';
+ const soc=[['instagram','Instagram'],['youtube','YouTube']].filter(x=>safe(P[x[0]])).map(x=>`<a href="${esc(P[x[0]])}" target="_blank" rel="noopener">${x[1]}</a>`).join(' · ');
+ $('#root').innerHTML=`<section class="hero"><small>${esc(P.role)}</small><h1>${esc(P.name)}</h1><p class="mu" style="max-width:560px;font-size:18px">${esc(P.tagline)}</p><p><a class="btn" href="#work">View my work</a> <a class="btn o" href="#contact">Get in touch</a></p></section>
+ <section id="work"><h2>Selected Work</h2><div class="chips">${['All',...S.cats].map(c=>`<button class="chip ${c===filter?'on':''}" data-f="${esc(c)}">${esc(c)}</button>`).join('')}</div>
+ <div class="grid">${list.map(p=>`<div class="pc" data-p="${S.projects.indexOf(p)}"><div class="th" style="${safe(p.thumb)?`background-image:url('${esc(p.thumb)}')`:''}"></div><h3>${esc(p.title)}</h3><small>${esc(p.cat)}</small></div>`).join('')||'<p class="mu">Projects coming soon.</p>'}</div></section>
+ <section id="about"><h2>About</h2><p class="mu" style="max-width:680px;white-space:pre-line">${esc(P.about)}</p><h2 style="margin-top:40px">Services</h2><div class="sv">${P.services.split('\n').filter(x=>x.trim()).map(x=>`<div>${esc(x)}</div>`).join('')}</div></section>
+ <section id="contact"><h2>Let’s work together</h2><p class="mu">Have a project in mind? Send me a message.</p><p>${P.email?`<a class="btn" href="mailto:${esc(P.email)}">${esc(P.email)}</a>`:'<span class="mu">Add your email from the Admin panel.</span>'}</p><p class="mu">${soc}</p></section>
+ <footer><span>© ${new Date().getFullYear()} ${esc(P.name)}. All rights reserved.</span><button class="lnk" id="ab">Admin</button></footer>`;
+}
+function lightbox(i){
+ const p=S.projects[i],v=p.video||'',own=v.startsWith('media/');
+ $('#lb').innerHTML=`<div class="box"><div class="top"><h3 style="margin:0">${esc(p.title)}</h3><button class="lnk" data-x>Close ✕</button></div><p class="mu">${esc(p.cat)}</p>${own?`<video controls autoplay playsinline src="${esc(v)}" poster="${esc(safe(p.thumb))}"></video>`:`<div class="th" style="${safe(p.thumb)?`background-image:url('${esc(p.thumb)}')`:''}"></div>${safe(v)?`<p><a class="btn" href="${esc(v)}" target="_blank" rel="noopener">Watch video ↗</a></p>`:''}`}<p>${esc(p.desc)}</p></div>`;
+ $('#lb').classList.add('open');
+}
+function login(){
+ $('#adm').innerHTML=`<div class="box" style="max-width:380px"><div class="top"><h3 style="margin:0">Admin login</h3><button class="lnk" data-x>✕</button></div><br><input id="u" placeholder="Username" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"><input id="pw" type="password" placeholder="Password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"><p id="er" style="color:var(--ac);margin:0 0 10px"></p><button class="btn" id="go">Sign in</button></div>`;
+ $('#adm').classList.add('open');
+}
+function dash(){
+ const d=draft,P=d.profile;let b='';
+ if(tab==='projects')b=`<div class="card"><h3 style="margin-top:0">Add project</h3><input id="pt" placeholder="Project title"><select id="pc">${d.cats.map(c=>`<option>${esc(c)}</option>`).join('')}</select><textarea id="pd" placeholder="Short description"></textarea><label>Thumbnail image</label><input id="pi" type="file" accept="image/*"><label>Video file (up to 20 MB, needs the Publish tab set up)</label><input id="pv" type="file" accept="video/*"><input id="pl" placeholder="…or a YouTube / Vimeo link (https://)"><button class="btn" id="add">Add project</button> <span id="msg" class="mu"></span></div>${d.projects.map((p,i)=>`<div class="row"><span>${esc(p.title)} <small class="mu">· ${esc(p.cat)}</small></span><button class="lnk" data-del="${i}">Delete</button></div>`).join('')||'<p class="mu">No projects yet.</p>'}`;
+ else if(tab==='categories')b=`<div class="card"><input id="nc" placeholder="New category name"><button class="btn" id="addc">Add category</button></div>${d.cats.map((c,i)=>`<div class="row"><span>${esc(c)}</span><button class="lnk" data-dc="${i}">Remove</button></div>`).join('')}`;
+ else if(tab==='publish'){const g=GH()||{};b=`<div class="card"><h3 style="margin-top:0">One-click publishing (GitHub Pages)</h3><p class="mu" style="font-size:14px;margin-top:0">Add your GitHub token once and “Publish changes” updates your live site directly.</p><label>GitHub token (fine-grained, Contents: read &amp; write, only for your site repo)</label><input data-g="token" type="password" value="${esc(g.token)}"><label>Repository (username/repo)</label><input data-g="repo" placeholder="maamish6050-alt/Aamish-portfolio" value="${esc(g.repo)}"><label>Branch</label><input data-g="branch" placeholder="main" value="${esc(g.branch)}"><label>File path</label><input data-g="path" placeholder="index.html" value="${esc(g.path)}"></div>`}
+ else b=[['name','Name'],['role','Role'],['tagline','Tagline'],['about','About / introduction'],['services','Services (one per line)'],['email','Email'],['instagram','Instagram link'],['youtube','YouTube link']].map(f=>`<label>${f[1]}</label>${['about','services','tagline'].includes(f[0])?`<textarea data-k="${f[0]}">${esc(P[f[0]])}</textarea>`:`<input data-k="${f[0]}" value="${esc(P[f[0]])}">`}`).join('');
+ $('#adm').innerHTML=`<div class="box"><div class="top"><h3 style="margin:0">Admin dashboard</h3><span><button class="btn" id="pub">Publish changes</button> <button class="lnk" id="lo">Log out</button></span></div><p id="ps" class="mu" style="margin:8px 0"></p><div>${['projects','categories','profile','publish'].map(t=>`<button class="tb ${t===tab?'on':''}" data-t="${t}">${t}</button>`).join('')}</div>${b}</div>`;
+ $('#adm').classList.add('open');
+}
+const GHD={repo:'maamish6050-alt/Aamish-portfolio',branch:'main',path:'index.html'};
+const repoName=r=>String(r||'').trim().replace(/^(https?:\/\/)?(www\.)?github\.com\//i,'').replace(/\.git$/i,'').replace(/\/+$/,'');
+const GH=()=>{let g={};try{g=JSON.parse(localStorage.getItem('gh')||'null')||{}}catch(e){}return{token:g.token||'',repo:repoName(g.repo)||GHD.repo,branch:g.branch||GHD.branch,path:g.path||GHD.path}};
+const rd=(f,m)=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=()=>no(new Error('Could not read file'));r[m](f)});
+const b64=s=>{const b=new TextEncoder().encode(s);let r='';for(let i=0;i<b.length;i+=32768)r+=String.fromCharCode.apply(null,b.subarray(i,i+32768));return btoa(r)};
+async function img(f){const u=await rd(f,'readAsDataURL');return new Promise((ok,no)=>{const i=new Image();i.onload=()=>{const k=Math.min(1,900/i.width),c=document.createElement('canvas');c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.8))};i.onerror=()=>no(new Error('Not a valid image'));i.src=u})}
+async function ghPut(g,path,c64,msg){const br=g.branch||'main',u=`https://api.github.com/repos/${g.repo}/contents/${path}`,h={Authorization:'Bearer '+g.token,Accept:'application/vnd.github+json'};let sha;
+ const r=await fetch(u+'?ref='+encodeURIComponent(br),{headers:h});if(r.ok)sha=(await r.json()).sha;else if(r.status!==404)throw new Error('GitHub error '+r.status+' — check token and repo name.');
+ const w=await fetch(u,{method:'PUT',headers:h,body:JSON.stringify({message:msg,content:c64,branch:br,sha})});if(!w.ok)throw new Error('GitHub: '+((await w.json()).message||w.status))}
+async function vid(f){const g=GH();if(!g||!g.token||!g.repo)throw new Error('Video upload needs GitHub set up in the Publish tab. Or paste a YouTube/Vimeo link instead.');if(f.size>20*1048576)throw new Error('Video is over 20 MB.');
+ const path='media/'+Date.now()+'-'+f.name.replace(/[^\w.-]/g,'_');await ghPut(g,path,(await rd(f,'readAsDataURL')).split(',')[1],'Add video');return path}
+function buildDoc(st){const c=document.documentElement.cloneNode(true);['#root','#adm','#lb'].forEach(s=>{const e=c.querySelector(s);e.innerHTML='';e.className=s==='#root'?'':'ov'});c.querySelector('#data').textContent=JSON.stringify(st).replace(/</g,'\\u003c');c.querySelector('body').className='';return '<!doctype html>\n'+c.outerHTML}
+document.addEventListener('click',async e=>{
+ const t=e.target,g=k=>t.getAttribute(k);
+ if(g('data-f')!==null){filter=g('data-f');site()}
+ else if(t.closest('[data-p]'))lightbox(t.closest('[data-p]').getAttribute('data-p'));
+ else if(g('data-x')!==null){$('#lb').classList.remove('open');$('#adm').classList.remove('open')}
+ else if(t.id==='ab'){if(admin){draft=structuredClone(S);dash()}else login()}
+ else if(t.id==='go'){if($('#u').value.trim().toLowerCase()==='aamish'&&$('#pw').value.trim()==='aamish00'){admin=true;try{sessionStorage.setItem('adm','1')}catch(x){}draft=structuredClone(S);dash()}else $('#er').textContent='Wrong username or password.'}
+ else if(t.id==='lo'){admin=false;try{sessionStorage.removeItem('adm')}catch(x){}$('#adm').classList.remove('open')}
+ else if(g('data-t')){tab=g('data-t');dash()}
+ else if(g('data-del')!==null){draft.projects.splice(+g('data-del'),1);dash()}
+ else if(g('data-dc')!==null){draft.cats.splice(+g('data-dc'),1);dash()}
+ else if(t.id==='addc'){const v=$('#nc').value.trim();if(v&&!draft.cats.includes(v)){draft.cats.push(v);dash()}}
+ else if(t.id==='add'){
+  const m=$('#msg'),title=$('#pt').value.trim();if(!title){m.textContent='Enter a title.';return}
+  m.textContent='Uploading…';t.disabled=true;
+  try{const th=$('#pi').files[0],vf=$('#pv').files[0],p={title,cat:$('#pc').value,desc:$('#pd').value.trim(),thumb:th?await img(th):'',video:vf?await vid(vf):$('#pl').value.trim()};
+   if(!p.video){m.textContent='Add a video file or link.';t.disabled=false;return}
+   draft.projects.unshift(p);dash();$('#ps').textContent='Project added. Click “Publish changes” to make it live.'}
+  catch(x){m.textContent=x.message||'Upload failed.';t.disabled=false}
+ }
+ else if(t.id==='pub'){
+  const s=$('#ps');s.textContent='Publishing…';
+  t.disabled=true;
+  try{const g=GH();if(!g.token||!g.repo)throw new Error('Add your GitHub token in the Publish tab to publish changes.');
+   await ghPut(g,g.path||'index.html',b64(buildDoc(draft)),'Update site');Object.assign(S,structuredClone(draft));site();s.textContent='Published ✓ Live in about a minute.'}
+  catch(x){s.textContent=x.message||'Publish failed.'}
+  t.disabled=false
+ }
+});
+document.addEventListener('input',e=>{const gk=e.target.getAttribute('data-g');if(gk){const g=GH()||{};g[gk]=e.target.value.trim();try{localStorage.setItem('gh',JSON.stringify(g))}catch(x){}}
+ const k=e.target.getAttribute('data-k');if(k&&draft)draft.profile[k]=e.target.value});
+site();
+</script>
+<script async="" src="/.netlify/scripts/ar" data-netlify-deploy-id="6b0fe701b70b9a45737112d0" data-netlify-site-id="05486302-bade-49f4-94ff-05530ea454a2" data-agent-runner-id="6b0fe48fc9d057464332d823"></script>
+<script async="" src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="05486302-bade-49f4-94ff-05530ea454a2" data-app-host="app.netlify.com" data-account-tier="free"></script>
+<iframe id="nl-badge-frame" title="Powered by Netlify" srcdoc="&lt;!doctype html&gt;&lt;html&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;color-scheme&quot; content=&quot;dark&quot;&gt;&lt;style&gt;
+    :root{--nl-vw:1536px;--nl-vh:738px}
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:transparent;overflow:hidden}
+    body{display:flex;align-items:flex-end;justify-content:flex-end;height:100vh;
+      padding:8px 18px 18px 8px;
+      font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;font-size:14px;line-height:1.5;color:#f4f9f9;-webkit-font-smoothing:antialiased}
+    .nl-wrap{display:flex;flex-direction:column;align-items:flex-end;gap:10px;width:max-content;max-width:calc(var(--nl-vw,100vw) - 26px)}
+    button{font-family:inherit;cursor:pointer}
+    :focus-visible{outline:2px solid #32e6e2;outline-offset:2px;border-radius:6px}
+    .nl-icon-btn{position:relative;flex:none;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;border:1px solid transparent;background:transparent;color:#d5e3e6;transition:background .15s ease,color .15s ease}
+    .nl-icon-btn:hover{background:rgba(255,255,255,0.08);color:#f4f9f9}
+    .nl-tap::after{content:&quot;&quot;;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+      width:max(100%,44px);height:max(100%,44px)}
+    @keyframes nl-rise{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important}}
+  
+      .nl-card{position:relative;display:none;width:min(340px,calc(var(--nl-vw,100vw) - 26px));max-height:calc(var(--nl-vh,100vh) - 84px);overflow-y:auto;background:linear-gradient(180deg,#132832 0%,#0e1e25 100%);border:1px solid rgba(255,255,255,0.09);border-radius:18px;padding:18px;transform-origin:bottom right;animation:nl-rise .3s cubic-bezier(.34,1.4,.4,1) both}
+      .nl-card.open{display:block}
+      .nl-card-close{position:absolute;top:10px;right:10px}
+      .nl-card h2{margin:0;padding-right:30px;font-size:16px;font-weight:750;letter-spacing:-0.015em;line-height:1.35}
+      .nl-card h2 em{font-style:normal;background:linear-gradient(90deg,#32e6e2,#4d7cfe,#9a6bff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+      .nl-card p{margin:8px 0 0;font-size:12.5px;color:#d5e3e6}
+      .nl-prompt{position:relative;margin-top:14px;background:#10222b;border:1px solid rgba(255,255,255,0.09);border-radius:14px;padding:10px 12px;transition:border-color .15s ease,box-shadow .15s ease}
+      .nl-prompt:focus-within{border-color:#05bdba;box-shadow:0 0 0 3px rgba(5,189,186,0.18)}
+      .nl-prompt textarea{display:block;width:100%;height:38px;resize:none;border:0;outline:none;background:transparent;color:#f4f9f9;font:inherit;font-size:13px;line-height:19px;padding:0 28px 0 0}
+      .nl-prompt textarea::placeholder{color:#a9bdc2}
+      .nl-send{position:absolute;right:9px;bottom:9px;width:24px;height:24px;flex:none;display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:50%;background:#05bdba;color:#02191b;transition:background .15s ease}
+      .nl-send:hover{background:#32e6e2}
+      @media (pointer: coarse){
+        .nl-prompt textarea{font-size:16px;line-height:21px;height:42px}
+      }
+      .nl-or{display:flex;align-items:center;gap:10px;margin:12px 0;font-size:10.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#a9bdc2}
+      .nl-or::before,.nl-or::after{content:&quot;&quot;;flex:1;height:1px;background:rgba(255,255,255,0.09)}
+      .nl-drop{display:flex;align-items:center;justify-content:space-between;gap:6px;text-decoration:none;background:#1b3a45;border:1px solid rgba(255,255,255,0.09);border-radius:10px;padding:10px 12px;font-size:13px;font-weight:600;color:#cfe0e3;transition:background .15s ease,color .15s ease,border-color .15s ease}
+      .nl-drop:hover{background:#224753;color:#f4f9f9;border-color:rgba(50,230,226,0.3)}
+      .nl-drop .nl-arrow{transition:transform .18s cubic-bezier(.34,1.4,.4,1)}
+      .nl-drop:hover .nl-arrow{transform:translateX(3px)}
+      .nl-badge{display:flex;align-items:center;gap:9px;white-space:nowrap;border:1px solid rgba(255,255,255,0.09);background:linear-gradient(180deg,#142b34,#0e1e25);color:#f4f9f9;border-radius:999px;padding:9px 14px 9px 11px;font-size:13px;font-weight:600;letter-spacing:0.01em;transition:border-color .2s ease}
+      .nl-badge:hover{border-color:rgba(50,230,226,0.26)}
+      .nl-hide{display:block;width:100%;margin-top:10px;border:0;background:transparent;color:#a9bdc2;font-size:11.5px;font-weight:600;padding:4px;border-radius:8px;transition:color .15s ease}
+      .nl-hide:hover{color:#d5e3e6;text-decoration:underline}
+      .nl-badge-label{color:#d5e3e6;font-weight:500}
+      .nl-badge-brand{font-weight:750}
+    &lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+      &lt;div class=&quot;nl-wrap&quot;&gt;
+        &lt;section class=&quot;nl-card&quot; id=&quot;nl-card&quot; aria-label=&quot;Build your own site on Netlify&quot;&gt;
+          &lt;button type=&quot;button&quot; class=&quot;nl-icon-btn nl-tap nl-card-close&quot; id=&quot;nl-card-close&quot; aria-label=&quot;Close&quot;&gt;&lt;svg width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 16 16&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.9&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4.5 4.5 11.5 11.5M11.5 4.5 4.5 11.5&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+          &lt;h2&gt;&lt;em&gt;Build your own site with Netlify&lt;/em&gt;&lt;/h2&gt;
+          &lt;p&gt;Describe what you want, and an AI agent designs, builds and deploys it in minutes.&lt;/p&gt;
+          &lt;form class=&quot;nl-prompt&quot; action=&quot;https://app.netlify.com/start&quot; method=&quot;get&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+            &lt;textarea name=&quot;prompt&quot; rows=&quot;2&quot; required maxlength=&quot;300&quot; autocomplete=&quot;off&quot;
+                      enterkeyhint=&quot;go&quot;
+                      placeholder=&quot;A shop for my handmade surfboards&amp;hellip;&quot;
+                      aria-label=&quot;Describe the site you want to build&quot;&gt;&lt;/textarea&gt;
+            &lt;button type=&quot;submit&quot; class=&quot;nl-send nl-tap&quot; aria-label=&quot;Build this site&quot;&gt;&lt;svg width=&quot;13&quot; height=&quot;13&quot; viewBox=&quot;0 0 16 16&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.8&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M8 12.75v-9.5M3.9 7.35 8 3.25l4.1 4.1&quot;/&gt;&lt;/svg&gt;&lt;/button&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_source&quot; value=&quot;netlify_badge&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_campaign&quot; value=&quot;loops&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_medium&quot; value=&quot;owned&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_content&quot; value=&quot;prompt&quot;&gt;
+            &lt;input type=&quot;hidden&quot; name=&quot;utm_id&quot; value=&quot;05486302-bade-49f4-94ff-05530ea454a2&quot;&gt;
+            
+          &lt;/form&gt;
+          &lt;div class=&quot;nl-or&quot;&gt;&lt;span&gt;or&lt;/span&gt;&lt;/div&gt;
+          &lt;a class=&quot;nl-drop&quot; href=&quot;https://app.netlify.com/drop?utm_source=netlify_badge&amp;utm_campaign=loops&amp;utm_medium=owned&amp;utm_content=drop&amp;utm_id=05486302-bade-49f4-94ff-05530ea454a2&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;
+            &lt;span&gt;Drop a site you already have&lt;/span&gt;&lt;span class=&quot;nl-arrow&quot; aria-hidden=&quot;true&quot;&gt;&amp;rarr;&lt;/span&gt;
+          &lt;/a&gt;
+          
+        &lt;/section&gt;
+        &lt;button type=&quot;button&quot; class=&quot;nl-badge&quot; id=&quot;nl-badge&quot; aria-expanded=&quot;false&quot; aria-controls=&quot;nl-card&quot;
+                aria-label=&quot;Powered by Netlify — build your own site&quot;&gt;
+          &lt;svg width=&quot;18&quot; height=&quot;18&quot; viewBox=&quot;-45.625 -47.625 456.25 456.25&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot;&gt;
+    &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M122.608 207.222V298.975C122.608 301.415 123.574 303.775 125.317 305.518L177.467 357.668C181.06 361.261 186.932 361.261 190.525 357.668L232.675 315.519C236.268 311.926 236.268 306.053 232.675 302.434L133.119 202.878C129.231 198.99 122.608 201.726 122.608 207.222Z&quot; fill=&quot;white&quot;/&gt;
+    &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M232.675 44.8449L190.525 2.69468C186.932 -0.898228 181.06 -0.898228 177.467 2.69468L125.317 54.846C123.574 56.5889 122.608 58.922 122.608 61.362V153.115C122.608 158.584 129.231 161.346 133.119 157.459L232.675 57.9031C236.268 54.3101 236.268 48.4385 232.675 44.8187V44.8449Z&quot; fill=&quot;white&quot;/&gt;
+    &lt;path fill-rule=&quot;evenodd&quot; clip-rule=&quot;evenodd&quot; d=&quot;M307.482 126.543L151.056 174.243C145.238 176.012 145.238 184.243 151.056 186.013L307.482 233.713C310.726 234.705 314.319 233.82 316.706 231.407L361.483 186.629C365.076 183.036 365.076 177.165 361.483 173.545L316.706 128.767C314.292 126.354 310.753 125.469 307.482 126.462V126.515V126.543Z&quot; fill=&quot;white&quot;/&gt;
+    &lt;path d=&quot;M48.6878 131.481L6.52195 173.647C2.91992 177.249 2.91992 183.089 6.52195 186.691L48.6883 228.857C52.2903 232.459 58.1302 232.459 61.7322 228.857L103.898 186.691C107.5 183.089 107.5 177.249 103.898 173.647L61.7317 131.481C58.1297 127.879 52.2899 127.879 48.6878 131.481Z&quot; fill=&quot;white&quot;/&gt;&lt;/svg&gt;
+          &lt;span&gt;&lt;span class=&quot;nl-badge-label&quot;&gt;Powered by&lt;/span&gt; &lt;span class=&quot;nl-badge-brand&quot;&gt;Netlify&lt;/span&gt;&lt;/span&gt;
+        &lt;/button&gt;
+      &lt;/div&gt;
+      &lt;script&gt;
+        
+    function nlSend(){
+      var wrap=document.querySelector('.nl-wrap'),boxes=[];
+      for(var i=0;i&lt;wrap.children.length;i++){
+        var c=wrap.children[i];
+        if(!c.offsetWidth||!c.offsetHeight)continue;
+        boxes.push({x:c.offsetLeft-wrap.offsetLeft+8,
+                    y:c.offsetTop-wrap.offsetTop+8,
+                    w:c.offsetWidth,h:c.offsetHeight});
+      }
+      parent.postMessage({nlHud:'resize',
+        width:wrap.offsetWidth+26,
+        height:wrap.offsetHeight+26,
+        boxes:boxes},'*');
+    }
+    function nlSendSoon(){requestAnimationFrame(nlSend);}
+    window.addEventListener('load',nlSend);
+    window.addEventListener('message',function(e){
+      if(e.source!==parent||!e.data||e.data.nlHud!=='viewport')return;
+      var s=document.documentElement.style;
+      s.setProperty('--nl-vw',e.data.w+'px');
+      s.setProperty('--nl-vh',e.data.h+'px');
+      document.documentElement.classList.toggle('nl-narrow',e.data.w&lt;600);
+      nlSendSoon();
+    });
+    var nlCoarse=window.matchMedia('(pointer: coarse)').matches;
+    function nlSubmit(form){
+      if(form.requestSubmit)return form.requestSubmit();
+      if(form.checkValidity&amp;&amp;!form.checkValidity())
+        return form.reportValidity&amp;&amp;form.reportValidity();
+      form.submit();
+    }
+  
+        var badge=document.getElementById('nl-badge'),card=document.getElementById('nl-card'),
+            box=card.querySelector('textarea');
+        function setOpen(open){
+          card.classList.toggle('open',open);
+          badge.setAttribute('aria-expanded',open?'true':'false');
+          nlSendSoon();
+          if(open&amp;&amp;!nlCoarse)box.focus();
+        }
+        box.addEventListener('keydown',function(e){
+          if(e.key==='Enter'&amp;&amp;!e.shiftKey){e.preventDefault();nlSubmit(box.form);}
+        });
+        badge.addEventListener('click',function(){setOpen(!card.classList.contains('open'));});
+        document.getElementById('nl-card-close').addEventListener('click',function(){setOpen(false);badge.focus();});
+        document.addEventListener('keydown',function(e){
+          if(e.key==='Escape'&amp;&amp;card.classList.contains('open')){setOpen(false);badge.focus();}
+        });
+        card.addEventListener('click',function(e){
+          if(e.target.closest('#nl-hide'))parent.postMessage({nlHud:'state',value:'hidden'},'*');
+        });
+      &lt;/script&gt;
+    &lt;/body&gt;&lt;/html&gt;" style="position: fixed; bottom: 0px; right: 0px; border: 0px; margin: 0px; padding: 0px; background: transparent; color-scheme: dark; z-index: 2147483645; width: 197px; height: 64px; clip-path: path(&quot;M 3 3 H 184 V 51 H 3 Z&quot;);" data-nl-ready="1"></iframe></body></html>
